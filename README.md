@@ -1,6 +1,6 @@
-# TWRP for the Samsung Galaxy J7 2016
+# OrangeFox for the Samsung Galaxy Feel (SC-04J)
 
-TWRP device tree for Samsung Galaxy J7 2016 (`a3xpremiumlte`), based on the TWRP AOSP 12.1 manifest.
+OrangeFox device tree for Samsung Galaxy Feel (SC-04J) (`a3xpremiumlte`, Exynos 7870), based on Android 12.1.
 
 ## Build
 ```bash
